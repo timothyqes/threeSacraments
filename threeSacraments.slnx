@@ -3,5 +3,5 @@
     <Platform Name="x64" />
     <Platform Name="x86" />
   </Configurations>
-  <Project Path="threeSacraments/threeSacraments.vcxproj" />
+  <Project Path="threeSacraments/threeSacraments.vcxproj" Id="3f1b3fb2-cea6-4290-9226-ea73fe5fb1da" />
 </Solution>

@@ -145,6 +145,10 @@
   <ItemGroup>
     <ClInclude Include="mercy.h" />
   </ItemGroup>
+  <ItemGroup>
+    <Text Include="canvasInstructions.txt" />
+    <Text Include="ideas.txt" />
+  </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
   </ImportGroup>

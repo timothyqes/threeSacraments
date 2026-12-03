@@ -1,3 +1,6 @@
+/* Began working on this code on a separate project. Here is the link on GitHub:
+	https://github.com/timothyqes/finalPresentation
+*/
 #include "mercy.h"
 
 #include <iostream>
@@ -10,7 +13,7 @@ int main()
 	CountingSins countingSins;
 
 	//Prompting and storing the name of the person:
-	std::cout << "Enter the name of a person (yourself, or an imaginary person). " << std::endl;
+	std::cout << "Enter the name of a person (yourself, or an imaginary person)." << std::endl;
 	std::cout << "They will have the opportunity to be baptized, be forgiven by God in the Sacrament "
 		<< " of Confession, and to receive Jesus in the Sacrament of Holy Communion. " << std::endl;
 	std::cout << "These sacraments restore and strengthen relationship with God. "
@@ -28,11 +31,8 @@ int main()
 		person.stateOfGrace = true;
 	}
 
-	//Most of the code lies on this loop:
-	while (person.forgivenMortalSinsList.size() != 9) //I.e., ten slots have not been filled yet.
-	{
-		sacraments::sacramentOfBaptism(person, countingSins);
-	}
+	sacraments::sacramentOfBaptism(person, countingSins);
+
 	//Prints the number of venial and mortal sins forgiven for every moment of absolution.
 	if (person.forgivenMortalSinsList.size() == 9)
 	{
